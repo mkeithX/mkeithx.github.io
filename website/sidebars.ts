@@ -53,6 +53,7 @@ const sidebars: SidebarsConfig = {
                 'guides/system-administration/ms-entra/custom-branding',
                 'guides/system-administration/ms-entra/deploy-gsa',
                 //
+                //
               ],
             },
             {
@@ -69,6 +70,7 @@ const sidebars: SidebarsConfig = {
                 'guides/system-administration/ms-intune/enable-copilot-edge',
                 'guides/system-administration/ms-intune/deploy-win32-app',
                 'guides/system-administration/ms-intune/enroll-device',
+                'guides/system-administration/ms-intune/m365-apps-baseline',
               ],
             },
             {
