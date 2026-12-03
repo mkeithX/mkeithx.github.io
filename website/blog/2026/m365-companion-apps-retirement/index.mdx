@@ -1,83 +1,93 @@
 ---
 title: M365 Companion Apps Retirement
-description: What Administrators Need to Know
+description: What IT Administrators Need to Know
 authors: [mkeithx]
 tags: [updates]
 date: 2026-11-29
 ---
 
-**Hey Admins!**
+## Hey Admins!
 
+Microsoft has announced the retirement of the Microsoft 365 Companion Apps, including Calendar, People, and Files (MC1474111). These applications will become fully non-functional on December 16, 2026.
 
-Microsoft 365 Companion Apps apps will reach end of life on **December 16, 2026** and here what we may need to prepare.
+While the retirement is expected to have minimal impact on most organizations, IT administrators should take steps to prevent future installations and remove existing deployments from managed devices.
 
-![tes](./img/Microsoft_365-Companions_image_1.png)
+![Microsoft 365 Companion Apps](./img/Microsoft_365-Companions_image_1.png)
 
 {/* truncate */}
 
-:::caution[IMPORTANT]
+## What's Changing?
 
-This announcement was published in the Microsoft 365 Admin Center ([MC1474111](https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1474111)) in September, and while the retirement is expected to have minimal impact, admins are encourage to review the changes and complete any required actions before the retirement date.
+The Microsoft 365 Companion Apps were designed as lightweight Windows experiences for accessing calendar information, people, and files. Microsoft has confirmed that retiring these apps does not affect the underlying Microsoft 365 services or user data.
+
+![Microsoft 365 Companion Apps](https://support.microsoft.com/en-us/microsoft-365-companions/media/m365-companions-copiliot.jpg)
+>photo source: 
+
+Users will continue to access the same information through familiar Microsoft 365 experiences, including:
+
+- Outlook
+- Microsoft Teams
+- Windows Search
+- File Explorer
+- SharePoint
+- OneDrive
+- Word, Excel, and PowerPoint
+- Microsoft Copilot
+
+No files, contacts, meetings, or other Microsoft 365 data will be deleted as part of this retirement.
+
+## Required Actions for IT Administrators
+
+Organizations should begin planning for the removal of the Companion Apps by completing the following activities.
+
+### 1. Stop New Installations
+
+Review deployment methods and remove any configurations that may continue installing the apps.
+
+This includes:
+
+- Microsoft Intune assignments
+- Software distribution platforms
+- Internal application catalogs
+- Deployment documentation and installer links
+
+If your organization previously enabled automatic installation through Microsoft 365 Apps, Microsoft recommends clearing the setting in the Microsoft 365 Apps admin center.
+
+### 2. Communicate with Users
+
+Notify users about the retirement before uninstalling the applications. Proactive communication helps reduce confusion and ensures users understand where to access equivalent functionality moving forward.
+
+### 3. Remove Existing Installations
+
+Use Microsoft Intune or your organization's endpoint management solution to uninstall the Companion Apps from managed devices.
+
+### 4. Support Unmanaged Devices
+
+Users with unmanaged Windows devices will need to uninstall the applications themselves. Organizations should provide clear instructions as part of their communication plan.
+
+### 5. Monitor Completion
+
+After the removal process begins, verify that the applications have been successfully removed from managed devices and confirm that no deployment policies remain that could reinstall them.
+
+:::caution[Intune Administrators]
+
+If the Companion Apps were deployed through Microsoft Intune, ensure any **Required** or **Available for enrolled devices** assignments are removed. Leaving these assignments in place may cause Intune to reinstall the applications after they have been removed.
+
+:::
+
+Learn more about detailed guidance, support remediation mediation methods and troubleshooting [in this article](https://learn.microsoft.com/en-us/microsoft-365-apps/companions/companion-app-retirement).
+
+Administrators should follow Microsoft's documentation for the most current instructions, scripts, and deployment guidance.
+
+:::tip
+
+For most organizations, this retirement represents a straightforward application cleanup effort rather than a service retirement. Planning ahead and communicating early will help ensure a smooth transition for users.
 
 :::
 
 
-## Admin Tasks
 
-For IT admins, primary tasks are straightforward:
-
-### 1. Identify Existing Deployments
-
-Review whether the Companion Apps are currently installed within your organization.
-
-Installations may have occurred through:
-
-- Automatic Microsoft 365 Apps deployment
-- Microsoft Intune
-- Third-party software deployment solutions
-- Direct user installation
-
-### 2. Stop Future Deployments
-
-If your organization deployed the Companion Apps through Microsoft Intune or another device management platform, remove any assignments that continue to make the applications available.
-
-This prevents devices from reinstalling the software after removal.
-
-### 3. Disable Companion App Rollout Settings
-
-Review configuration settings in the Microsoft 365 Apps admin experience and ensure Companion App deployment settings are no longer enabled.
-
-This helps reduce administrative confusion during cleanup activities.
-
-### 4. Remove Existing Installations
-
-Plan a managed uninstall using:
-
-- Microsoft Intune
-- Configuration Manager
-- Endpoint management platforms
-- Software deployment tools already used in your environment
-
-Organizations with unmanaged devices should provide users with self-service uninstall instructions.
-
-### 5. Communicate Early
-
-Although the impact is expected to be low, proactive communication helps avoid service desk tickets and user confusion.
-
-Consider communicating:
-
-- What is changing
-- When the applications will be removed
-- Alternative tools users should adopt
-- Confirmation that no Microsoft 365 data will be lost
-
-
-## Uninstall using a PowerShell script
-
-
-
-
-## **References**
+## References
 
 - [Microsoft 365 Companion Apps Retirement](https://learn.microsoft.com/en-us/microsoft-365-apps/companions/companion-app-retirement)
 - [Overview of Microsoft 365 Companion Apps](https://learn.microsoft.com/en-us/microsoft-365-apps/companions/overview)
