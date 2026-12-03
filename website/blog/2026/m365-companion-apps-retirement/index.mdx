@@ -6,91 +6,27 @@ tags: [updates]
 date: 2026-11-29
 ---
 
-Microsoft 365 Companion Apps apps will reach end of life on **December 16, 2026** and here's **What Administrators Need to Know**
+**Hey Admins!**
 
 
-
-
+Microsoft 365 Companion Apps apps will reach end of life on **December 16, 2026** and here what we may need to prepare.
 
 ![tes](./img/Microsoft_365-Companions_image_1.png)
 
 {/* truncate */}
 
-While the retirement will have minimal impact on most organizations, Microsoft 365 administrators should understand what is changing, how it affects users, and what actions are required before the retirement date.
-
-Microsoft has announced the retirement of the Microsoft 365 Companion Apps, including the **People Companion**, **Files Companion**, and **Calendar Companion** applications that were introduced for Windows 11 devices.
-
-
-
-
-
-
-Published Sep 18, 2026, Message ID MC1474111, companion apps will reach end of life on December 16, 2026.
-
-## What Are Microsoft 365 Companion Apps?
-
-Microsoft 365 Companion Apps were lightweight Windows 11 taskbar applications designed to provide quick access to:
-
-- People and organizational information
-- Microsoft 365 files and documents
-- Calendar events and meetings
-
-
-The applications integrated with Microsoft Graph and Microsoft 365 services to surface information directly from the Windows taskbar without requiring users to open Outlook, Teams, OneDrive, or SharePoint.
-
-## Retirement Timeline
-
 :::caution[IMPORTANT]
 
-Microsoft has announced that the Companion Apps will be fully retired and become nonfunctional by **December 16, 2026**.
-
-Organizations may choose to remove the applications earlier as part of their device management lifecycle.
+This announcement was published in the Microsoft 365 Admin Center ([MC1474111](https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1474111)) in September, and while the retirement is expected to have minimal impact, admins are encourage to review the changes and complete any required actions before the retirement date.
 
 :::
 
 
+## Admin Tasks
 
-## What Is Being Retired?
+For IT admins, primary tasks are straightforward:
 
-The following applications are affected:
-
-- Calendar Companion
-- People Companion
-- Files Companion
-
-These applications were included at no additional cost for eligible Microsoft 365 and Office 365 commercial customers.
-
-## Will Users Lose Data?
-
-No.
-
-The Companion Apps do not store business data separately from Microsoft 365 services. User files, meetings, contacts, and organizational information remain securely stored in Microsoft 365.
-
-Removing the applications does not delete:
-
-- Outlook calendar data
-- Microsoft Teams contacts and collaboration information
-- OneDrive or SharePoint files
-- Microsoft 365 content and permissions
-
-Users will continue to access the same information through existing Microsoft 365 applications and services.
-
-## Recommended Alternatives
-
-Microsoft recommends using existing Microsoft 365 experiences instead of the Companion Apps.
-
-| Companion App | Recommended Alternative |
-|--------------|-------------------------|
-| Calendar Companion | Outlook, Microsoft Teams |
-| People Companion | Outlook, Microsoft Teams |
-| Files Companion | OneDrive, SharePoint, File Explorer, Windows Search, Microsoft 365 Apps |
-| All Companion Apps | Microsoft Copilot |
-
-Organizations that have deployed Microsoft Copilot may find that users can locate people, meetings, and files more efficiently through natural language queries than through the Companion Apps themselves.
-
-## What Administrators Need To Do
-
-### 1. Identify Existing Installations
+### 1. Identify Existing Deployments
 
 Review whether the Companion Apps are currently installed within your organization.
 
@@ -135,18 +71,9 @@ Consider communicating:
 - Alternative tools users should adopt
 - Confirmation that no Microsoft 365 data will be lost
 
-## What This Means for Organizations
 
-The retirement reflects Microsoft's broader strategy of consolidating productivity experiences into core Microsoft 365 services such as Outlook, Teams, OneDrive, SharePoint, Windows Search, and Copilot.
+## Uninstall using a PowerShell script
 
-For most organizations, this change should have little operational impact because the Companion Apps duplicated functionality already available within existing Microsoft 365 applications.
-
-For administrators, the primary tasks are straightforward:
-
-- Stop any remaining deployments
-- Remove existing installations
-- Update documentation
-- Communicate alternative workflows to users
 
 
 
