@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://mkeithx.github.io" target="_blank" rel="noopener noreferrer">
-    <img src="./public/img/mkx-logo-1.png" alt="Visit The SpaceHub Project on GitHub" style="max-width: 50%; height: auto;">
+    <img src="./public/img/mkx-logo-1.png" alt="Visit The SpaceHub Project on GitHub" style="max-width: 35%; height: 35%;">
   </a>
   <h1 align="left">
   </h1>
