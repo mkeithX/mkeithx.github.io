@@ -50,7 +50,7 @@ function HomepageHeader(): JSX.Element {
           </Link>
           <Link
             className={clsx('button button--lg')}
-            to="/blog/2026/spacehub-portal">
+            to="/blog/2026/m365-companion-apps-retirement">
             {'Latest'}
           </Link>
         </div>
